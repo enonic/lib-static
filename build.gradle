@@ -7,6 +7,10 @@ plugins {
     id 'com.github.node-gradle.node' version '7.1.0'
 }
 
+xp {
+    scriptEngines = ['Nashorn', 'GraalJS']
+}
+
 def defaultEncoding = 'UTF-8'
 
 compileJava {
@@ -52,7 +56,7 @@ node {
 
   // Version of node to download and install (only used if download is true)
   // It will be unpacked in the workDir
-  version = '24.15.0'
+  version = '24.23.0'
 }
 
 tasks.withType(Copy) {
