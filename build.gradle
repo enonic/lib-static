@@ -7,6 +7,10 @@ plugins {
     id 'com.github.node-gradle.node' version '7.1.0'
 }
 
+xp {
+    scriptEngines = ['Nashorn', 'GraalJS']
+}
+
 def defaultEncoding = 'UTF-8'
 
 compileJava {
