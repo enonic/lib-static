@@ -7,6 +7,10 @@ plugins {
     id 'com.github.node-gradle.node' version '7.1.0'
 }
 
+xp {
+    scriptEngines = ['Nashorn', 'GraalJS']
+}
+
 def defaultEncoding = 'UTF-8'
 
 compileJava {
@@ -29,6 +33,7 @@ dependencies {
   testImplementation libs.junit.jupiter
   testRuntimeOnly libs.junit.platform.launcher
   testImplementation libs.mockito.junit.jupiter
+  testImplementation "com.enonic.xp:testing:${xpVersion}"
 }
 
 processResources {
